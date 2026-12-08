@@ -4,7 +4,7 @@ metadata:
   name: cloudwatch-agent
   namespace: amazon-cloudwatch
 spec:
-  image: public.ecr.aws/cloudwatch-agent/cloudwatch-agent:1.300074.1b2005
+  image: public.ecr.aws/cloudwatch-agent/cloudwatch-agent:1.300075.0b2061
   mode: daemonset
   nodeSelector:
     kubernetes.io/os: linux
