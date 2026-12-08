@@ -49,7 +49,7 @@ spec:
     spec:
       containers:
         - name: cloudwatch-agent
-          image: public.ecr.aws/cloudwatch-agent/cloudwatch-agent:1.300074.1b2005
+          image: public.ecr.aws/cloudwatch-agent/cloudwatch-agent:1.300075.0b2061
           ports:
             - containerPort: 25888
               hostPort: 25888
